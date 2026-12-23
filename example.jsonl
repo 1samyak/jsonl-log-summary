@@ -1,0 +1,3 @@
+{"level":"INFO","service":"api","message":"example request"}
+{"level":"error","service":"jobs","message":"sample failure"}
+{"level":"info","service":"api","message":"example response"}
